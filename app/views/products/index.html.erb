@@ -1,2 +1,11 @@
 <h2>I have a message for you:</h2>
 <h1>BEING KIND is EASY and FREE</h1>
+
+<h3>Products</h3>
+<div id="products">
+    <% @products.each do |product| %>
+        <div>
+            <%= link_to product.name, product_path(product.id) %>
+        </div>
+    <% end %>
+</div>
